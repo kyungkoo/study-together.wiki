@@ -17,6 +17,17 @@
 | `bytearray` | 바이트 어레이 |
 | `frozenset` | 프로즌 셋 |
 
+## 함수
+
+```python
+# 정의
+def create_greeting(name: str) -> str:
+    return "hello " + name
+
+# 호출
+greeting: str = create_greeting("kyungkoo")
+```
+
 ## 클래스
 
 ## lambda
