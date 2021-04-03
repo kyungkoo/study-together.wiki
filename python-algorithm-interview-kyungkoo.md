@@ -2,4 +2,25 @@
 
 ## 2부 파이썬
 
-파이썬 타입
+### 인덴트
+- 공백 4칸 이 국룰
+- [PEP8](https://www.python.org/dev/peps/pep-0008/) 을 기반으로 한다
+
+### 네이밍 컨벤션
+- 변수명은 스네이크 케이스가 국룰
+- 클래스명은 카멜 케이스로 하고 있음
+
+### 타입 힌트
+- PEP 484 문서에 추가
+- python 3.5 에 추가됨
+- `변수명: type` 으로 선언
+
+```python
+# 변수
+a: str = "1"
+
+## 함수
+def fn(a: int) -> bool:
+```
+
+### 리스트 컴프리헨션: [code](https://gist.github.com/kyungkoo/e29e446a917c7273deadd8b8ab0450e5)
