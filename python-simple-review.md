@@ -1,6 +1,6 @@
 # Python 간단 정리
 
-## 타입
+## 타입: [code](https://gist.github.com/kyungkoo/4f880e95193a42f1f3d1801958e443dc)
 
 | 타입 | 설명 |
 |---|:---:|
@@ -13,5 +13,3 @@
 | `dict` | 딕셔너리 (맵) |
 | `tuple` | 튜플 |
 | `bytes` | 바이트 |
-
-### [test code](https://gist.github.com/kyungkoo/4f880e95193a42f1f3d1801958e443dc)
