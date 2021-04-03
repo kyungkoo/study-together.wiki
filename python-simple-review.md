@@ -4,14 +4,14 @@
 
 | 타입 | 설명 |
 |---|:---:|
-|bool| `True` or `False` |
-|int| 정수 |
-|float| 실수 |
-|str| 문자열 |
-|list| 리스트(배열) |
-|set| 셋 |
-|dict| 딕셔너리 (맵) |
-|tuple| 튜플 |
-|bytes| 바이트 |
+| `bool` | `True` or `False` |
+| `int` | 정수 |
+| `float` | 실수 |
+| `str` | 문자열 |
+| `list` | 리스트(배열) |
+| `set` | 셋 |
+| `dict` | 딕셔너리 (맵) |
+| `tuple` | 튜플 |
+| `bytes` | 바이트 |
 
 ### [test code](https://gist.github.com/kyungkoo/4f880e95193a42f1f3d1801958e443dc)
