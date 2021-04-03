@@ -16,3 +16,12 @@
 | `complex` | 복소수 |
 | `bytearray` | 바이트 어레이 |
 | `frozenset` | 프로즌 셋 |
+
+## 클래스
+
+## lambda
+
+### 선언
+```python
+
+```
