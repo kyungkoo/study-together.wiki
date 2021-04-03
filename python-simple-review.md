@@ -13,3 +13,6 @@
 | `dict` | 딕셔너리 (맵) |
 | `tuple` | 튜플 |
 | `bytes` | 바이트 |
+| `complex` | 복소수 |
+| `bytearray` | 바이트 어레이 |
+| `frozenset` | 프로즌 셋 |
