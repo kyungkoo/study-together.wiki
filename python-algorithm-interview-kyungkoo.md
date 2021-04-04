@@ -2,6 +2,9 @@
 
 ## 2부 파이썬
 
+### 테스트 코드
+- [code](https://gist.github.com/kyungkoo/e29e446a917c7273deadd8b8ab0450e5)
+
 ### 인덴트
 - 공백 4칸 이 국룰
 - [PEP8](https://www.python.org/dev/peps/pep-0008/) 을 기반으로 한다
@@ -23,10 +26,14 @@ a: str = "1"
 def fn(a: int) -> bool:
 ```
 
-### 리스트 컴프리헨션: [code](https://gist.github.com/kyungkoo/e29e446a917c7273deadd8b8ab0450e5)
+### 리스트 컴프리헨션
+- 
 
 ### 제러레이터
 - 루프의 반복 동작을 제어할 수 있는 루틴 형태
 - `yield` 를 사용
 - 제너레이터를 활용하는 대표 함수로 `range()` 가 있음
+
+### enumerate
+- 순서가 있는 자료형을 인덱스를 포함한 enumerate 객체로 반환
 
