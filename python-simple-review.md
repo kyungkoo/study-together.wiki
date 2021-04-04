@@ -1,5 +1,10 @@
 # Python 간단 정리
 
+## Docs
+- https://docs.python.org/3/
+- [한글 문서 지원](https://docs.python.org/ko/3/)
+
+
 ## 타입: [code](https://gist.github.com/kyungkoo/4f880e95193a42f1f3d1801958e443dc)
 
 | 타입 | 설명 |
