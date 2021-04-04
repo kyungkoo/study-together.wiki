@@ -24,3 +24,7 @@ def fn(a: int) -> bool:
 ```
 
 ### 리스트 컴프리헨션: [code](https://gist.github.com/kyungkoo/e29e446a917c7273deadd8b8ab0450e5)
+
+### 제러레이터
+- 루프의 반복 동작을 제어할 수 있는 루틴 형태
+- `yield` 를 사용
