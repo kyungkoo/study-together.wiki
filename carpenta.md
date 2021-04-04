@@ -1,1 +1,2 @@
-hi
+# 파이선 알고리즘 인터뷰 
+[2장](https://github.com/kyungkoo/study-together/wiki/carpenta:-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%BD%94%EB%94%A9-%EC%9D%B8%ED%84%B0%EB%B7%B0-2%EC%9E%A5)
