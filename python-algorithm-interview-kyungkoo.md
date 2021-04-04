@@ -37,3 +37,12 @@ def fn(a: int) -> bool:
 ### enumerate
 - 순서가 있는 자료형을 인덱스를 포함한 enumerate 객체로 반환
 
+```python
+a = [1,2,3,4,5]
+
+# index 와 값을 한번에 확인하려면
+for i, v in enumerate(a):
+    print("index:", i)
+    print("vlaue:", v)
+
+```
