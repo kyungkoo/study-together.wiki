@@ -7,8 +7,7 @@
 ## 2부. 파이썬
 [3장. 파이썬](https://github.com/kyungkoo/study-together/wiki/carpenta:-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%BD%94%EB%94%A9-%EC%9D%B8%ED%84%B0%EB%B7%B0-3%EC%9E%A5)
 
-[4장. 빅오, 자료형]
-- [ ] TODO
+[4장. 빅오, 자료형](https://github.com/kyungkoo/study-together/wiki/carpenta:-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%BD%94%EB%94%A9-%EC%9D%B8%ED%84%B0%EB%B7%B0-4%EC%9E%A5)
 
 [5장. 리스트 딕셔너리]
 - [ ] TODO
