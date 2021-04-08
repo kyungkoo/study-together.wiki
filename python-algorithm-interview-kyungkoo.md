@@ -46,3 +46,36 @@ for i, v in enumerate(a):
     print("vlaue:", v)
 
 ```
+
+### print 함수
+
+```python
+# 기본적으로 여러 값을 출력하면 값 사이는 공백으로 구분된다
+print('A', 'B') # print('A','B') 도 마찬가지
+>>> A1 A2
+
+# 다른 값으로 구분하고자 할때에는 sep 옵션을 사용하자
+print('A', 'B', sep='&')
+>>> A&B
+
+# print 함수는 항상 줄바꿈을 수행한다. 이를 변경하고자 할 때에는 end 옵션을 사용한다
+print('A', 'B', end='')
+print('C','D')
+>>> A BC D
+
+# 리스트를 출력할때는 join 함수를 사용해서 출력하는것도 방법이다
+ex = ['나는', '공부를', '한다']
+print(' '.join(ex))
+>>> 나는 공부를 한다
+
+# formatting 하는 방법은 여러가지가 있으며 아래는 그 중 하나
+first_name = 'kyungkoo'
+last_name = 'kang'
+
+print('{0}-{1}'.format(last_name, first_name))
+>>>kang-kyungkoo
+
+# 3.6 이후 버전에서는 아래와 같이 f-string 방식을 지원하며, 속도가 좀 더 빠르다고 함
+print(f'{last_name}_{first_name}')
+>>>kang_kyungkoo
+```
