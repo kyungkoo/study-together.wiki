@@ -79,3 +79,6 @@ print('{0}-{1}'.format(last_name, first_name))
 print(f'{last_name}_{first_name}')
 >>>kang_kyungkoo
 ```
+
+## [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
+- 실용적인 관점에서 좋은 파이썬 코드를 작성하는데 도움을 줌
